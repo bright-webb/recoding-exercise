@@ -10,16 +10,6 @@ func CountIf(f func(string) bool, arr []string) int
 
 The function should return the number of elements in `arr` that satisfy the condition defined by `f`.
 
-## Example
-
-```go
-isUpper := func(s string) bool {
-    return s == strings.ToUpper(s)
-}
-
-result := CountIf(isUpper, []string{"HELLO", "world", "GO"})
-fmt.Println(result)
-```
 
 ## Output
 
